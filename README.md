@@ -1,6 +1,8 @@
-# VoidNet IDK Python
+# VoidNet IDK (Intelligence Development Kit)
 
-A Python package that displays a welcome message for VoidNet on Alpha Channel.
+A Python library for interacting with the OpenVoidNet API at [api.openvoidnet.com](https://api.openvoidnet.com).
+
+VoidNet IDK is part of the OpenVoidNet ecosystem, providing tools and libraries for developers to build intelligent applications.
 
 ## Installation
 
@@ -33,6 +35,12 @@ import voidnet
 voidnet.greetings()
 ```
 
+## Features
+
+- Command-line greeting tool
+- Modular package structure for future API integrations
+- Easy-to-use Python library interface
+
 ## Development
 
 To run tests:
@@ -41,9 +49,23 @@ To run tests:
 python test/test_voidnet.py
 ```
 
+## Contributing
+
+Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to contribute.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for version history.
+
 ## License
 
-[MIT License](LICENSE)  # Assuming MIT, or specify
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+
+## Links
+
+- [OpenVoidNet](https://openvoidnet.com)
+- [API Documentation](https://api.openvoidnet.com)
+- [GitHub Repository](https://github.com/roshaan-akther/Voidnet-IDK-Python)
 
 ## Author
 
