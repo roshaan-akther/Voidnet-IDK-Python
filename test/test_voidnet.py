@@ -1,0 +1,3 @@
+import voidnet
+
+voidnet.greetings()

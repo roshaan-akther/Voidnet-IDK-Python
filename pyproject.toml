@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voidnet"
+version = "0.2.0"
+description = "A package that displays a welcome message for VoidNet on Alpha Channel"
+authors = [{name = "Roshan"}]
+dependencies = []
+
+[project.scripts]
+voidnet = "voidnet:greetings"
